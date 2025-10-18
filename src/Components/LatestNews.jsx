@@ -1,0 +1,29 @@
+import React from "react";
+import Marquee from "react-fast-marquee";
+
+const LatestNews = () => {
+  return (
+    <div className="flex items-center gap-5 bg-base-200 p-3">
+      <button className="text-base-100 bg-secondary btn ">Latest</button>
+      <Marquee className="flex gap-5" pauseOnHover={true} speed={30}>
+        <p className="font-bold">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores
+          minus reprehenderit quia ullam, corporis natus recusandae debitis!
+          Quas, eligendi facilis!
+        </p>
+        <p className="font-bold">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores
+          minus reprehenderit quia ullam, corporis natus recusandae debitis!
+          Quas, eligendi facilis!
+        </p>
+        <p className="font-bold">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores
+          minus reprehenderit quia ullam, corporis natus recusandae debitis!
+          Quas, eligendi facilis!
+        </p>
+      </Marquee>
+    </div>
+  );
+};
+
+export default LatestNews;
